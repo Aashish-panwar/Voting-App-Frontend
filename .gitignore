@@ -1,0 +1,15 @@
+# Angular
+node_modules/
+.angular/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
